@@ -291,7 +291,7 @@ export function App() {
       </main>
 
       {/* Floating Quest Tracker (Top-Left below HUD) */}
-      <aside className="pointer-events-auto fixed left-3 top-28 z-20 w-72 max-w-[calc(100vw-1.5rem)] rounded-2xl border border-amber-500/30 bg-slate-950/80 shadow-2xl backdrop-blur-xl sm:top-20">
+      <aside className="pointer-events-auto fixed left-3 top-28 z-20 w-72 max-w-[calc(100vw-1.5rem)] rounded-2xl border border-amber-500/30 bg-slate-950/80 shadow-2xl backdrop-blur-xl 2xl:top-20">
         <button
           type="button"
           onClick={() => setQuestExpanded((v) => !v)}
@@ -333,9 +333,9 @@ export function App() {
                     onClick={() => openStoryChapter(ch.id)}
                     className="flex w-full items-center justify-between gap-2 rounded-xl border border-slate-800 bg-slate-900/90 px-2.5 py-1.5 text-left transition hover:border-amber-400/50 cursor-pointer"
                   >
-                    <div className="min-w-0">
+                    <div className="flex min-w-0 flex-1 items-center gap-1.5">
                       <span
-                        className={`mr-1.5 rounded px-1 py-0.5 text-[9px] font-bold ${
+                        className={`shrink-0 rounded px-1 py-0.5 text-[9px] font-bold ${
                           ch.isLightNovelExclusive
                             ? 'bg-purple-500/30 text-purple-200'
                             : 'bg-sky-500/20 text-sky-200'
