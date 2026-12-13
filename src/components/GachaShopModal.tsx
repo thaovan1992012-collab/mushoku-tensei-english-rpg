@@ -450,12 +450,16 @@ export const GachaShopModal: React.FC<GachaShopModalProps> = ({
                         )}
                       </div>
 
-                      <div className="mt-2.5 flex h-28 items-center justify-center overflow-hidden rounded-xl border border-slate-700/80 bg-slate-950/70">
+                      <div
+                        className={`mt-2.5 flex items-center justify-center overflow-hidden rounded-xl border border-slate-700/80 bg-slate-950/70 ${
+                          revealPulls.length === 1 ? 'h-56' : 'h-32'
+                        }`}
+                      >
                         {portrait ? (
                           <img
                             src={portrait}
                             alt={item.nameVn}
-                            className="h-full w-full object-cover object-top"
+                            className="h-full w-full object-contain"
                           />
                         ) : item.type === 'pet' ? (
                           <PawPrint className="h-8 w-8 text-purple-300" />
